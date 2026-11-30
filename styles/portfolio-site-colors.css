@@ -10,7 +10,7 @@ h2 {
 }
 
 .Background {
-    background-color: #E6EAED;
+    background-color: #d8e0e6;
     color: #1e150f;
 }
 
@@ -30,16 +30,16 @@ h2 {
 }
 
 .Primary {
-    background-color: #063d2d;
+    background-color: #487b68;
     color: #F7F8F6;
 }
 
 .Accent {
-    background-color: #eeaf67;
+    background-color: #f7c48a;
     color: #1e150f;
 }
 
 .Accent-2 {
-    background-color: #edc1ee;
+    background-color: #99c2d8;
     color: #1e150f;
 }
