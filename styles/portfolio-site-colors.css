@@ -1,0 +1,45 @@
+div {
+    width: 500px;
+    height: 100px;
+    
+    margin-top: 25px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.Background {
+    background-color: #E6EAED;
+    color: #1e150f;
+}
+
+.Surface {
+    background-color: #F7F8F6;
+    color: #1e150f;
+}
+
+.Text {
+    background-color: #1e150f;
+    color: #F7F8F6;
+}
+
+.Muted {
+    background-color: #66544A;
+    color: #F7F8F6;
+}
+
+.Primary {
+    background-color: #063d2d;
+    color: #F7F8F6;
+}
+
+.Accent {
+    background-color: #eeaf67;
+    color: #1e150f;
+}
+
+.Accent-2 {
+    background-color: #edc1ee;
+    color: #1e150f;
+}
