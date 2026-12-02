@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ida-Sofie Karlsson</title>
+    <meta name="description" content="CV of Ida-Sofie Karlsson, junior fullstack developer with a background in executive administration.">
+    <title>Ida-Sofie Karlsson | Junior Fullstack Developer</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -12,203 +13,158 @@
 </head>
 
 <body>
-    <header class="header">
-        <div class="header-content">
-            <span>From boardroom to codebase</span>
-            <h1>Ida-Sofie Karlsson</h1>
-        </div>
+    <div class="page">
 
-        <div class="header-img">
-            <img src="images/Bild2.png" alt="Ida-Sofie Karlsson" >       
-            <!-- OBS: no "/" before search path, otherwise github page img doesn't load -->
-        </div>
-    </header>
-
-    <main>
-        <section class="section-contact-summary">
-            <!-- Contact section -->
-            <div class="div-contact-info">
-                <h2>Contact</h2>
-                <ul>    
-                    <li>ida.sofie.karlsson<wbr>@gmail.com</li>
-                    <li><a href="https://www.linkedin.com/in/idasofiekarlsson/" target="_blank">LinkedIn</a></li>
-                    <li><a href="https://github.com/IdaSofieKarlsson" target="_blank">GitHub</a></li>
-                </ul>
+        <header class="header">
+            <div class="header-content">
+                <span class="tagline">From boardroom to codebase</span>
+                <h1>Ida-Sofie Karlsson</h1>
             </div>
-            <!-- Summary section -->
-            <div class="div-summary">
+
+            <div class="header-img">
+                <!-- OBS: no "/" before search path, otherwise github page img doesn't load -->
+                <img src="images/Bild2.png" alt="Portrait of Ida-Sofie Karlsson">
+            </div>
+        </header>
+
+        <!-- One grid holds all four cells, so the divider lines always line up.
+             On desktop: contact | summary on row 1, details | work on row 2.
+             On mobile: everything stacks in the order below. -->
+        <main class="cv-grid">
+
+            <section class="summary">
                 <h2>Summary</h2>
-                <p>Junior fullstack developer and career changer with 15+ years of professional experience. 
-                    In 2025 I completed two full-time programmes at Sundsgårdens Folkhögskola covering the modern 
-                    web stack: HTML, CSS, JavaScript, TypeScript, React, Node.js, REST APIs, SQL and NoSQL databases, 
+                <p>Junior fullstack developer and career changer with 15+ years of professional experience.
+                    In 2025 I completed two full-time programmes at Sundsgårdens Folkhögskola covering the modern
+                    web stack: HTML, CSS, JavaScript, TypeScript, React, Node.js, REST APIs, SQL and NoSQL databases,
                     Docker, authentication and test-driven development.</p>
-                <p>Before turning to code I spent five years as Executive Assistant at an AI-driven healthtech company on its way 
-                    to a Nasdaq listing, where I also designed and built electronic case report forms for clinical studies. 
-                    That background gives me a real business perspective: structured problem solving, clear documentation, 
-                    hard deadlines and direct customer communication. I'm looking for a first developer role where I can keep learning 
+                <p>Before turning to code I spent five years as Executive Assistant at an AI-driven healthtech company on its way
+                    to a Nasdaq listing, where I also designed and built electronic case report forms for clinical studies.
+                    That background gives me a real business perspective: structured problem solving, clear documentation,
+                    hard deadlines and direct customer communication. I'm looking for a first developer role where I can keep learning
                     and take ownership from day one.</p>
-            </div>
-        </section>
-        
-        <!-- Div with sections details and section work experience-->
-        <div class="div-sections-details-work-experience">
-            <!-- Narrow section to the left, Section for education, skills, and languages -->
-            <section class="section-details">
-                <!-- Education section -->
-                <div class="div-education">
-                    <h2>Education</h2>
-                    <div class="education">
-                        <h3>Sundsgårdens Folkhögskola</h3>
-                        <h4>Backend Developer (YH-kurs, 99p)</h4>
-                        <h4>aug 2025 till jan 2026</h4>
-                        <p>Yrkeshögskolekurs i serverside-webbutveckling. Projektbaserad, heltid, undervisning på engelska.</p>
-                    </div>
-                    <div class="education">
-                        <h3>Sundsgårdens Folkhögskola</h3>
-                        <h4>Tech for Women (Frontend / webbutveckling)</h4>
-                        <h4>jan 2025 till jun 2025</h4>
-                        <p>Heltidsutbildning inom frontendutveckling, undervisning på engelska. 
-                            Projektbaserad med team- och individuella uppgifter.</p>
-                    </div>
-                </div>
-                <!-- Languages section -->
-                <div class="div-languages">
-                    <h2>Languages</h2>
-                    <ul>
-                        <li>Swedish</li>
-                        <li>English</li>
-                    </ul>
-                </div>
-                <!-- Skills section -->
-                <div class="div-skills">
-                    <h2>Skills</h2>
-                    <span>JavaScript</span><span>TypeScript</span><span>Node.js</span><span>Express</span>
-                    <span>API development (REST)</span><span>SQL</span><span>NoSQL</span><span>MongoDB</span>
-                    <span>OAuth</span><span>Firebase/Auth0</span><span>Testing and test-driven development</span>
-                    <span>agile workflows</span><span>Git/GitHub</span><span>Docker</span>
-                    <span>HTML5</span><span>CSS3</span><span>Figma</span><span>React</span>
-                </div>
             </section>
-            <!-- Main section for work experience -->
-            <section class="section-work-experience">    
-                <!-- Work experience section -->
+
+            <section class="contact">
+                <h2>Contact</h2>
+                <ul class="contact-list">
+                    <li><a href="mailto:ida.sofie.karlsson@gmail.com">ida.sofie.karlsson<wbr>@gmail.com</a></li>
+                    <li><a href="https://www.linkedin.com/in/idasofiekarlsson/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                    <li><a href="https://github.com/IdaSofieKarlsson" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                </ul>
+            </section>
+
+            <section class="work-experience">
                 <h2>Work Experience</h2>
-                <div class="jobb">
-                    <h3>TRiQ Arena</h3>
-                    <ul>
-                        <li>Remote</li>
-                        <li>Administrative Assistant </li>
-                        <li>Jan 2023 - Apr 2023</li>
-                    </ul>
-                    <p>Supported sales and marketing for a modular outdoor sports equipment company. 
-                        Created presentation materials and managed CRM data entry in HubSpot. 
-                        Handled marketing and general administrative tasks remotely.</p>
-                </div>
-                <div class="jobb">
-                    <h3>Vita In Mare AB / Collogh Cares (Canada)</h3>
-                    <ul>
-                        <li>Remote</li>
-                        <li>Administrative Consultant</li>
-                        <li>May 2022 - Sep 2022</li>
-                    </ul>
-                    <p>Contracted to a Canadian digital health startup developing a preventive care app for chronic kidney disease. 
-                        Wrote factual content for the app; designed questionnaire logic and question sequencing. 
-                        Managed the full administrative flow. Fully remote, all communication in English.</p>
-                </div>
-                <div class="jobb">
+
+                <article class="job">
                     <h3>Lytics Health AB &amp; Lytics Data Capture AB</h3>
-                    <ul>
-                        <li>Malmö</li>
+                    <ul class="job-meta">
                         <li>Executive Assistant &amp; e-CRF Specialist</li>
-                        <li>Sep 2015- Jun 2020</li>
+                        <li>Malmö</li>
+                        <li>Sep 2015 – Jun 2020</li>
                     </ul>
-                    <p>Primary support to CEO and board of an AI-driven medical data company (chronic kidney disease, cardiac, COPD) 
-                        preparing for Nasdaq First North Growth Market listing. 
-                        Full ownership of corporate administration: board minutes, Bolagsverket filings, legal document management, 
-                        recruitment coordination. 
-                        Designed and built electronic Case Report Forms (e-CRF) for clinical studies using proprietary EDC software, 
-                        in direct collaboration with clients — interpreting protocols, optimising logic, language, and layout. 
-                        Managed website content, marketing materials, presentations, and internal communications. 
-                        Worked across two legal entities simultaneously (Lytics Health + subsidiary Lytics Data Capture AB). 
-                    </p>
-                </div>
-                <!--
-                <div class="jobb">
-                    <h3>Skatteverket</h3>
-                    <ul>
-                        <li>place/remote</li>
-                        <li>title</li>
-                        <li>date</li>
+                    <ul class="job-points">
+                        <li>Designed and built electronic Case Report Forms (e-CRF) for clinical studies using proprietary EDC software,
+                            working directly with clients: interpreting protocols and optimising logic, language and layout.</li>
+                        <li>Primary support to the CEO and board of an AI-driven medical data company (chronic kidney disease, cardiac, COPD)
+                            preparing for a Nasdaq First North Growth Market listing.</li>
+                        <li>Full ownership of corporate administration: board minutes, Bolagsverket filings, legal document management
+                            and recruitment coordination.</li>
+                        <li>Managed website content, marketing materials, presentations and internal communications.</li>
+                        <li>Worked across two legal entities simultaneously (Lytics Health and subsidiary Lytics Data Capture AB).</li>
                     </ul>
-                    <p>Job description for Company 4.</p>
-                </div>
-                <div class="jobb">
-                    <h3>Post Danmark</h3>
-                    <ul>
-                        <li>place/remote</li>
-                        <li>title</li>
-                        <li>date</li>
+                </article>
+
+                <article class="job">
+                    <h3>Vita In Mare AB / Collogh Cares (Canada)</h3>
+                    <ul class="job-meta">
+                        <li>Administrative Consultant</li>
+                        <li>Remote</li>
+                        <li>May 2022 – Sep 2022</li>
                     </ul>
-                    <p>Job description for Company 5.</p>
-                </div>
-                <div class="jobb">
-                    <h3>Tidningsbärarna</h3>
-                    <ul>
-                        <li>place/remote</li>
-                        <li>title</li>
-                        <li>date</li>
+                    <ul class="job-points">
+                        <li>Contracted to a Canadian digital health startup developing a preventive care app for chronic kidney disease.</li>
+                        <li>Wrote factual content for the app and designed the questionnaire logic and question sequencing.</li>
+                        <li>Managed the full administrative flow. Fully remote, with all communication in English.</li>
                     </ul>
-                    <p>Job description for Company 5.</p>
-                </div>
-                <div class="jobb">
-                    <h3>Danisco Sugar</h3>
-                    <ul>
-                        <li>place/remote</li>
-                        <li>title</li>
-                        <li>date</li>
+                </article>
+
+                <article class="job">
+                    <h3>TRiQ Arena</h3>
+                    <ul class="job-meta">
+                        <li>Administrative Assistant</li>
+                        <li>Remote</li>
+                        <li>Jan 2023 – Apr 2023</li>
                     </ul>
-                    <p>Job description for Company 5.</p>
-                </div>
-                <div class="jobb">
-                    <h3>Akzo Nobel Inks</h3>
-                    <ul>
-                        <li>place/remote</li>
-                        <li>title</li>
-                        <li>date</li>
+                    <ul class="job-points">
+                        <li>Supported sales and marketing for a modular outdoor sports equipment company.</li>
+                        <li>Created presentation materials and managed CRM data entry in HubSpot.</li>
+                        <li>Handled marketing and general administrative tasks remotely.</li>
                     </ul>
-                    <p>Job description for Company 5.</p>
-                </div>
-                <div class="jobb">
-                    <h3>Manpower / Alufluor</h3>
-                    <ul>
-                        <li>place/remote</li>
-                        <li>title</li>
-                        <li>date</li>
-                    </ul>
-                    <p>Job description for Company 5.</p>
-                </div>
-                <div class="jobb">
-                    <h3>Höganäs AB</h3>
-                    <ul>
-                        <li>place/remote</li>
-                        <li>title</li>
-                        <li>date</li>
-                    </ul>
-                    <p>Job description for Company 5.</p>
-                </div>
-                <div class="jobb">
-                    <h3>Höganäs AB</h3>
-                    <ul>
-                        <li>place/remote</li>
-                        <li>title</li>
-                        <li>date</li>
-                    </ul>
-                    <p>Job description for Company 5.</p>
-                </div>-->
+                </article>
             </section>
-        </div>
-    </main>
-    <footer>
-    </footer>
+
+            <section class="details">
+
+                <div class="education">
+                    <h2>Education</h2>
+
+                    <div class="education-item">
+                        <h3>Sundsgårdens Folkhögskola</h3>
+                        <p class="education-programme">Backend Developer (Higher Vocational Education, 99 credits)</p>
+                        <p class="meta">Aug 2025 – Jan 2026</p>
+                        <p>Project-based, full-time course in server-side web development, taught in English.</p>
+                    </div>
+
+                    <div class="education-item">
+                        <h3>Sundsgårdens Folkhögskola</h3>
+                        <p class="education-programme">Tech for Women (Frontend / Web Development)</p>
+                        <p class="meta">Jan 2025 – Jun 2025</p>
+                        <p>Full-time frontend development programme, taught in English.
+                            Project-based, with both team and individual assignments.</p>
+                    </div>
+                </div>
+
+                <div class="languages">
+                    <h2>Languages</h2>
+                    <ul class="languages-list">
+                        <li><span class="language-name">Swedish</span><span class="language-level">Native</span></li>
+                        <li><span class="language-name">English</span><span class="language-level">Fluent, professional</span></li>
+                    </ul>
+                </div>
+
+                <div class="skills">
+                    <h2>Skills</h2>
+                    <ul class="skills-list">
+                        <li>JavaScript</li>
+                        <li>TypeScript</li>
+                        <li>Node.js</li>
+                        <li>Express</li>
+                        <li>REST API development</li>
+                        <li>SQL</li>
+                        <li>NoSQL</li>
+                        <li>MongoDB</li>
+                        <li>OAuth</li>
+                        <li>Firebase/Auth0</li>
+                        <li>Testing and TDD</li>
+                        <li>Agile workflows</li>
+                        <li>Git/GitHub</li>
+                        <li>Docker</li>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>Figma</li>
+                        <li>React</li>
+                    </ul>
+                </div>
+
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2026 Ida-Sofie Karlsson</p>
+        </footer>
+
+    </div>
 </body>
 </html>
